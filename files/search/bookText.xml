@@ -1,0 +1,418 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Search><pages Count="23"><page Index="1"><![CDATA[Faculty of Specific Education
+   Computer Department
+     Mansoura University
+
+            User Interface
+                      Design
+
+                       Dr. Wessam Mohammad Kamal ElSaid
+                      Assistant Professor of Computer Science
+
+                                   Mansoura University
+
+                           2021-2022]]></page><page Index="2"><![CDATA[Chapter 3: Graphical User Interface
+
+                                      78]]></page><page Index="3"><![CDATA[Chapter 3: Graphical User Interface
+                   Graphical User Interface
+
+3.1- An Overview
+Establishing a connection between the user interface and
+the application functionality has been simply
+implemented since the late 1970’s. Xerox PARC has
+been a major contributor to user interfaces including the
+first ever, Alto, where most general purpose GUI’s are
+derived from. The 1980’s were revolutionary for GUI’s
+across all platforms. The Xerox Star and the Apple Lisa
+both introduced major functionality from the menu bar,
+window controls, double-clickable icons, to dialog boxes,
+and monochrome displays. The evolution and popularity
+of the user interface continued to grow beyond initial
+thoughts. This increase of its use made it impossible to
+create a standard look for GUI’s. The wide range of
+operating systems with very distinct GUI’s are among the
+most popular and most recognizable. Microsoft Windows
+and Mac OS X are huge for laptop/desktop computers
+and Android, Apple iOS, and Windows Phone are the
+notable GUI’s for handheld devices. The creation of a
+
+                                      79]]></page><page Index="4"><![CDATA[Chapter 3: Graphical User Interface
+user-friendly interface does not involve a complex series
+of operations in today’s age. Different programs such as
+Microsoft Visual Studio make it very simple to get a GUI
+with high application functionality and are very attractive
+to users across the board.
+
+3.2- Windows Forms
+Since the release of the .NET platform (circa 2001), the
+base class libraries have included a particular API named
+Windows Forms, represented primarily by the
+System.Windows.Forms.dll assembly. The Windows
+Forms toolkit provides the types necessary to build
+desktop Graphical User Interfaces (GUIs), create custom
+controls, manage resources (e.g., string tables and icons),
+and perform other desktop centric programming tasks. In
+addition, a separate API named GDI+ (represented by the
+System.Drawing.dll assembly) provides additional types
+that allow programmers to generate 2D graphics, interact
+with networked printers, and manipulate image data. The
+Windows Forms (and GDI+) APIs remain alive and well
+
+                                      80]]></page><page Index="5"><![CDATA[Chapter 3: Graphical User Interface
+within the .NET 4.0 platform, and they will exist within
+the base class library for quite some time (arguably
+forever). However, Microsoft has shipped a brand new
+GUI toolkit called Windows Presentation Foundation
+(WPF) since the release of .NET 3.0. Nowadays, WPF
+provides a massive amount of horsepower that you can
+use to build bleeding-edge user interfaces, and it has
+become the preferred desktop API for current .NET
+graphical user interfaces.
+
+As shown in Figure 1, depending on the language that
+was chosen, there are lists of different projects that can be
+selected such as a MFC Application, Windows Console
+Application, and Windows Forms Application. Each one
+of these different types of applications can be used for a
+common interface. Still they each have their own special
+attributes, whether they differ from the code that they
+generate or the type of methods they used to create the
+actual form.
+
+                                      81]]></page><page Index="6"><![CDATA[Chapter 3: Graphical User Interface
+
+          Fig.1: New Windows Forms Application
+The empty form for the Windows Application will appear
+and this will serve as a foundation for the GUI as seen in
+Figure.2. All types of GUI’s consist of basic tools
+including: buttons, text boxes, labels, check boxes, etc.
+The more intuitive controls that the GUI handles care
+able to correlate with the functionality of the application.
+However, more controls can decrease the level of user
+friendliness of the actual GUI.
+
+                                      82]]></page><page Index="7"><![CDATA[Chapter 3: Graphical User Interface
+
+      Fig.2: Contents of Windows Forms Application
+3.3- Practical Activity in VB.NET
+One of the main planks of the Windows philosophy is
+that the application should be user friendly as possible -it
+should be intuitive to use. As a rule: "If it feels right, it
+must be right". Forms and controls are the basic building
+blocks for creating the GUI. Forms are objects that
+expose properties which define their appearance, methods
+which define their behavior, and events which define
+their interactions with the user by setting the properties of
+the form and writing the VB code to respond to its events,
+
+                                      83]]></page><page Index="8"><![CDATA[Chapter 3: Graphical User Interface
+you customize the objects to meet the requirements of
+your applications. Controls are objects that are contained
+within from objects. Each type of controls has its own set
+of properties, methods and events that make it suitable for
+a particular purpose. In this section, we will learn the
+basic concepts of working with forms and controls and
+their associated properties, methods and events.
+
+ First Activity
+
+In this activity we will explore the use of Labels,
+Textboxes and Command Buttons by writing a program
+to perform simple arithmetic operations. The activity
+steps are as follows:
+
+1. Open a new project.
+
+2. Add a new Form onto the project and set the following
+properties:
+
+                      Name:frmCalculate.
+                 Caption: A Simple Calculator
+
+                                      84]]></page><page Index="9"><![CDATA[Chapter 3: Graphical User Interface
+3. Place three labels and three TextBoxes onto the Form
+as shown in the Figure below.
+
+4. Set the properties of these objects (controls) as follows:
+
+5. Place a Command Button as shown in the figure and
+set its properties as follows:
+
+                                      85]]></page><page Index="10"><![CDATA[Chapter 3: Graphical User Interface
+                         Name: cmdAdd
+
+                   Caption: &Add Numbers
+
+6. Double click on the Command Button and write the
+following code:
+
+TxtResult.Text=Val(TxtNum1.Text)+Val(TxtNum2.Text)
+Note: Using a Val lets VB.NET know that you want a
+numeric result.
+
+7. Save the Form with the name "frmCalculator" in the
+project "Test"
+
+8. Run the Application from the Debug Menu or toolbar
+and enter two numbers on each TextBox and click on the
+Command Button to get the results.
+
+Task: Add three more Buttons to your Form and write
+the code for:
+
+- Subtracting Two Numbers
+- Multiplying Two numbers
+- Dividing Two Numbers
+
+                                      86]]></page><page Index="11"><![CDATA[Chapter 3: Graphical User Interface
+ Second Activity
+In this activity, we will explore the use of Checkbox,
+which presents a set of choices from which a user can
+choose one or more options at the same time. The activity
+steps are as follows:
+1. Add a new Form and set the following properties:
+
+                     Name: frmCheckBoxes
+            Caption: Formatting Text in TextBox
+2. Place a TextBox, two CheckBoxes and a Command
+Button as shown below:
+
+                                      87]]></page><page Index="12"><![CDATA[Chapter 3: Graphical User Interface
+3. Set the properties of those objects(controls) as follows:
+
+4. Double click the first CheckBox (ChkBold) and type
+the following code for the Click event:
+
+                 Private Sub ChkBold_Click()
+                  If ChkBold.Value = 1 Then
+                 TxtDisplay.Font.Bold = True
+
+                                Else
+                 TxtDisplay.Font.Bold = False
+
+                               End If
+                              End Sub
+5. Double click the second CheckBox (ChkItalic) and
+type the following code for the Click event:
+                Private Sub ChkItalic _Click()
+                  If ChkItalic.Value = 1 Then
+                 TxtDisplay.Font.Italic = True
+
+                                      88]]></page><page Index="13"><![CDATA[Chapter 3: Graphical User Interface
+                                Else
+
+                TxtDisplay.Font.Italic = False
+                               End If
+                              End Sub
+
+6. Double click the Command Button and write the
+following code for the Click event:
+
+                Private Sub ChkClose_Click()
+                    Unload frmCheckBoxes
+                              End Sub
+
+7. Save the Form as frmCheckBoxes and run it to verify
+whether the text in the Textbox can be formatted as
+required.
+
+Task: Add another CheckBox to the form for underlining
+the text. Give it the appropriate name and write the
+required code.
+
+ Third Activity
+
+In this activity, we will explore the use of Option
+Buttons, which presents a set of choices from which a
+
+                                      89]]></page><page Index="14"><![CDATA[Chapter 3: Graphical User Interface
+user can choose one option at a time. The activity steps
+are as follows:
+1. Add a new Form and set the following properties:
+
+                   Name: frmOptionButtons
+                   Caption: Selecting Gender
+2. Place a Label, two Option Buttons and a Command
+Button as shown in figure below:
+
+3. Set the following as properties for above controls:
+
+                                      90]]></page><page Index="15"><![CDATA[Chapter 3: Graphical User Interface
+
+4. Double click the Form and write the following code for
+the Load event of the Form:
+
+           Private Sub frmOptionButtons _Load()
+                     OptMale.Value = False
+                    OptFemale.Value =False
+                              End Sub
+
+5. Double click the Command Button and type the
+following code for the Click event:
+
+                 Private CmdConfirm_Click()
+                If OptMale.Value = True Then
+
+                   MsgBox "You are a Male"
+            ElseIf OptFemale.Value = True Then
+
+                 MsgBox "You are a Female"
+                                Else
+
+                                      91]]></page><page Index="16"><![CDATA[Chapter 3: Graphical User Interface
+       MsgBox "You are Neither Male nor Female"
+                               End If
+                              End Sub
+
+6. Save the form as "frmOptionBoxes" and run it and
+select an option, then Click the Command Button to view
+the selection results.
+ Fourth Activity
+In this, we will explore the use of Frames to Group
+Option Buttons. The activity steps are as follows:
+1. Add a new Form and set the following properties:
+
+                        Name: frmFrames
+     Caption: Using Frames to Group Option Buttons
+2. Place Two Frames and place the Option Buttons in
+each Frame as shown below:
+
+                                      92]]></page><page Index="17"><![CDATA[Chapter 3: Graphical User Interface
+
+3. Set the properties of the Frames and the Option
+Buttons as shown in the table below:
+
+4. Double click the Form and write the following code for
+the Load event:
+
+                Private Sub frmFrames_Load()
+                     OptMale.Value = False
+
+                                      93]]></page><page Index="18"><![CDATA[Chapter 3: Graphical User Interface
+                   OptFemale.Value = False
+
+                 OptCommerce.Value = False
+                    OptMusic.Value = False
+                     OptLaw.Value = False
+                              End Sub
+
+5. Place a Command Button as shown in the figure and
+set the following properties
+
+                       Name: cmdConfirm
+             Caption: -&Confirm Your Selection
+6. Double Click on the Command Button and write the
+following code for the Click event:
+
+              Private Sub CmdConfirm_CliCk()
+                   Dim StrGender As String
+                   Dim StrCourse As String
+
+                If OptMale.Value = True Then
+                StrGender = "You are a Male"
+            ElseIf OptFemale.Value = True Then
+               StrGender = "You are a Female"
+
+                                Else
+
+                                      94]]></page><page Index="19"><![CDATA[Chapter 3: Graphical User Interface
+             StrGender = "You have No Gender"
+                               End If
+            If OptCommerce.Value = True Then
+
+          StrCourse = "Your course is Commerce"
+             ElseIf OptMusic.Value = True Then
+             StrCourse = "Your course is Music"
+              ElseIf OptLaw.Value = True Then
+              StrCourse = "Your course is Law"
+                                Else
+            StrCourse = "You are not registered"
+                               End If
+
+          MsgBox StrGender & "and" & StrCourse
+                              End Sub
+
+ Fifth Activity
+
+In this activity, we will explore the use of a ListBox,
+which is a scrollable list of choices from which the user
+can choose one. The activity steps are as follows:
+
+1. Add a new Form and set the following properties:
+
+                                      95]]></page><page Index="20"><![CDATA[Chapter 3: Graphical User Interface
+                       Name: frmCourses
+
+                     Caption: Courses Form
+2. Place a ListBox, a Label and a Command Button on
+the Form as shown below:
+
+3. Set the properties as below:
+
+4. Double click the Form and add the following code for
+the Load event:
+
+               Private Sub frmCourses_Load()
+1stCourses.AddItem("Programming Using Visual Basic")
+
+  1stCourses. AddItem("System Analysis and Design")
+
+                                      96]]></page><page Index="21"><![CDATA[Chapter 3: Graphical User Interface
+    1stCourses. AddItem("Client Server Technology")
+      1stCourses. AddItem("Computer Applications")
+    1stCourses. AddItem("Programming Using C++")
+                              End Sub
+
+Note: You can set the Sorted property of the ListBox to
+True in order to sort the items Alphabetically.
+
+5. Double Click the Command Button and write the
+following code for the Click event:
+
+                 Private Sub CmdOk_Click()
+             If 1stCourses. ListCount <> -1 Then
+         MsgBox "You Picked" & 1stCourses.Text
+
+                               End If
+                              End Sub
+Note: List count is a method used to count items on the
+List
+ - If reading 1 then it has 3 items
+ - If reading 0 then it has 1 items
+ - If reading -1 then it is empty
+
+                                      97]]></page><page Index="22"><![CDATA[Chapter 3: Graphical User Interface
+6. Save the Form as frmCourses and resave the project in
+order to make the Form part of the project.
+
+7. Run the application and select the Course and then
+click Ok.
+
+Task:
+
+1- Add a Command Button which can remove the First
+and Third item the ListBox by clicking on it.
+
+2- Add a Command Button to clear all the contents of the
+ListBox.
+
+3- Add a Command Button which you can use to
+Close/Exit the Form.
+ Sixth Activity: ComboBox
+
+      - It combines the features of a TextBox and a
+      ListBox.
+
+      - A ComboBox presents a scrollable list of choices
+      along with a TextEdit field. The user can either
+
+                                      98]]></page><page Index="23"><![CDATA[Chapter 3: Graphical User Interface
+      choose from the List or type a choice in the Edit
+      Field.
+
+ Seventh Activity: MessageBox
+      - It generates a standard window MessageBox with
+      the usual OK button as shown below. It can be used
+      for input as well as output and its message can be
+      reinforced by a bright symbol.
+
+                                      99]]></page></pages></Search>
